@@ -1,0 +1,1 @@
+En este inicial TP0 se desarrollara un programa basico en C que imprime el mensaje "Hola Mundo" a modo de prueba.
